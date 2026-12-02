@@ -2,3 +2,6 @@ Application: ecommerce
 Module: login
 Test Case: Valid login
 Expected Result: Login Successful
+
+Adding a new line of code after 1st commit 
+Bug Fixed
