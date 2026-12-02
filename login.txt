@@ -5,3 +5,5 @@ Expected Result: Login Successful
 
 Adding a new line of code after 1st commit 
 Bug Fixed
+
+adding line for chron pattern
